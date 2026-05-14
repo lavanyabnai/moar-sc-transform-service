@@ -1,0 +1,29 @@
+[
+  {
+    "delivery": "Fashion Retailer",
+    "product": "Slim Fit Jeans",
+    "type": "closest(Dynamic Sourcing)",
+    "parameter": "No parameters",
+    "sources": "Dubai DC",
+    "timePeriod": "All periods",
+    "inculusionType": "Include"
+  },
+  {
+    "delivery": "Dubai DC",
+    "product": "Leather Jacket",
+    "type": "closest(Dynamic Sourcing)",
+    "parameter": "No parameters",
+    "sources": "Bangladesh Textile Mills",
+    "timePeriod": "All periods",
+    "inculusionType": "Include"
+  },
+  {
+    "delivery": "Abu Dhabi DC",
+    "product": "Floral Maxi Dress",
+    "type": "closest(Dynamic Sourcing)",
+    "parameter": "No parameters",
+    "sources": "Vietnam Garment Factory",
+    "timePeriod": "All periods",
+    "inculusionType": "Include"
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "Name": "Zara Dubai",
+    "Type": "Fashion Retailer",
+    "Location": "Dubai",
+    "InclusionType": "Full",
+    "AdditionalParameters": "Parameter_1"
+  },
+  {
+    "Name": "H&M UAE",
+    "Type": "Boutique Chain",
+    "Location": "Abu Dhabi",
+    "InclusionType": "Partial",
+    "AdditionalParameters": "Parameter_2"
+  },
+  {
+    "Name": "Mango GCC",
+    "Type": "Department Store",
+    "Location": "Riyadh",
+    "InclusionType": "Partial",
+    "AdditionalParameters": "Parameter_3"
+  },
+  {
+    "Name": "Next KSA",
+    "Type": "Online Retailer",
+    "Location": "Doha",
+    "InclusionType": "Full",
+    "AdditionalParameters": "Parameter_4"
+  },
+  {
+    "Name": "Forever 21 Qatar",
+    "Type": "Fashion Retailer",
+    "Location": "Kuwait City",
+    "InclusionType": "Partial",
+    "AdditionalParameters": "Parameter_5"
+  },
+  {
+    "Name": "Massimo Dutti UAE",
+    "Type": "Boutique Chain",
+    "Location": "Muscat",
+    "InclusionType": "Full",
+    "AdditionalParameters": "Parameter_6"
+  },
+  {
+    "Name": "Pull&Bear Dubai",
+    "Type": "Department Store",
+    "Location": "Sharjah",
+    "InclusionType": "Partial",
+    "AdditionalParameters": "Parameter_7"
+  },
+  {
+    "Name": "Bershka GCC",
+    "Type": "Online Retailer",
+    "Location": "Jeddah",
+    "InclusionType": "Full",
+    "AdditionalParameters": "Parameter_8"
+  },
+  {
+    "Name": "Stradivarius UAE",
+    "Type": "Fashion Retailer",
+    "Location": "Manama",
+    "InclusionType": "Full",
+    "AdditionalParameters": "Parameter_9"
+  },
+  {
+    "Name": "COS Dubai",
+    "Type": "Boutique Chain",
+    "Location": "Dubai",
+    "InclusionType": "Partial",
+    "AdditionalParameters": "Parameter_10"
+  }
+]

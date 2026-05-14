@@ -1,0 +1,46 @@
+[
+  {
+    "sources": "Dubai DC",
+    "destination": "Abu Dhabi DC",
+    "product": "(All products)",
+    "vehicletype": "Truck",
+    "type":"LTL",
+    "parameter": "Partial delivery",
+    "priority": "FIFO",
+    "Days": "All days",
+    "time": "12:00 AM"
+  },
+  {
+    "sources": "Bangladesh Textile Mills",
+    "destination": "Dubai DC",
+    "product": "(All products)",
+    "vehicletype": "Truck",
+    "type": "LTL",
+    "parameter": "Partial delivery",
+    "priority": "FIFO",
+    "Days": "All days",
+    "time": "12:00 AM"
+  },
+  {
+    "sources": "Riyadh Fashion DC",
+    "destination": "Fashion Retailer",
+    "product": "(All products)",
+    "vehicletype": "Truck",
+    "type": "LTL",
+    "parameter": "Partial delivery",
+    "priority": "FIFO",
+    "Days": "All days",
+    "time": "12:00 AM"
+  },
+  {
+    "sources": "Abu Dhabi Fulfilment Hub",
+    "destination": "Dubai Mall",
+    "product": "(All products)",
+    "vehicletype": "Truck",
+    "type": "LTL",
+    "parameter": "Partial delivery",
+    "priority": "FIFO",
+    "Days": "All days",
+    "time": "12:00 AM"
+  }
+]

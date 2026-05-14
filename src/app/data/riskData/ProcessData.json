@@ -1,0 +1,74 @@
+[
+  {
+    "facility": "Dubai Distribution Centre",
+    "product": "Slim Fit Jeans",
+    "type": "Outbound Shipment",
+    "units": "Slim Fit Jeans Pallets",
+    "cost": "0.66",
+    "currency": "USD",
+    "time": "(All periods)"
+  },
+  {
+    "facility": "Riyadh Fashion DC",
+    "product": "Slim Fit Jeans",
+    "type": "Outbound Shipment",
+    "units": "Slim Fit Jeans Pallets",
+    "cost": "0.66",
+    "currency": "USD",
+    "time": "(All periods)"
+  },
+  {
+    "facility": "Riyadh Fashion DC",
+    "product": "Slim Fit Jeans",
+    "type": "Inbound Shipment",
+    "units": "Slim Fit Jeans Pallets",
+    "cost": "1",
+    "currency": "USD",
+    "time": "(All periods)"
+  },
+  {
+    "facility": "Abu Dhabi Fulfilment Hub",
+    "product": "Slim Fit Jeans",
+    "type": "Outbound Shipment",
+    "units": "Slim Fit Jeans Pallets",
+    "cost": "0.33",
+    "currency": "USD",
+    "time": "(All periods)"
+  },
+  {
+    "facility": "Dubai Distribution Centre",
+    "product": "Slim Fit Jeans",
+    "type": "Inbound Shipment",
+    "units": "Slim Fit Jeans Pallets",
+    "cost": "0.5",
+    "currency": "USD",
+    "time": "(All periods)"
+  },
+  {
+    "facility": "Dubai Distribution Centre",
+    "product": "Leather Jacket",
+    "type": "Inbound Shipment",
+    "units": "Leather Jacket Pallets",
+    "cost": "40",
+    "currency": "USD",
+    "time": "(All periods)"
+  },
+  {
+    "facility": "Dubai Distribution Centre",
+    "product": "Fabric Roll A",
+    "type": "Inbound Shipment",
+    "units": "Fabric Roll Pallets",
+    "cost": "40",
+    "currency": "USD",
+    "time": "(All periods)"
+  },
+  {
+    "facility": "Dubai Distribution Centre",
+    "product": "Accessory Kit A",
+    "type": "Inbound Shipment",
+    "units": "Accessory Kit Pallets",
+    "cost": "40",
+    "currency": "USD",
+    "time": "(All periods)"
+  }
+]

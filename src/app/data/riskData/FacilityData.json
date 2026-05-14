@@ -1,0 +1,56 @@
+[
+  {
+    "facility": "Dubai Distribution Centre",
+    "expenseType": "Carrying Cost",
+    "value": 0.005,
+    "currency": "USD",
+    "timeUnit": "day",
+    "productUnit": "pcs",
+    "timePeriod": "(All Periods)"
+  },
+  {
+    "facility": "Dubai Distribution Centre",
+    "expenseType": "Other Costs",
+    "value": 2630,
+    "currency": "USD",
+    "timeUnit": "day",
+    "productUnit": "",
+    "timePeriod": "(All Periods)"
+  },
+  {
+    "facility": "Abu Dhabi Fulfilment Hub",
+    "expenseType": "Other Costs",
+    "value": 70,
+    "currency": "USD",
+    "timeUnit": "day",
+    "productUnit": "",
+    "timePeriod": "(All Periods)"
+  },
+  {
+    "facility": "Riyadh Fashion DC",
+    "expenseType": "Other Costs",
+    "value": 100,
+    "currency": "USD",
+    "timeUnit": "day",
+    "productUnit": "",
+    "timePeriod": "(All Periods)"
+  },
+  {
+    "facility": "Riyadh Fashion DC",
+    "expenseType": "Carrying Cost",
+    "value": 0.2,
+    "currency": "USD",
+    "timeUnit": "day",
+    "productUnit": "Slim Fit Jeans Pallets",
+    "timePeriod": "(All Periods)"
+  },
+  {
+    "facility": "Abu Dhabi Fulfilment Hub",
+    "expenseType": "Carrying Cost",
+    "value": 0.1,
+    "currency": "USD",
+    "timeUnit": "day",
+    "productUnit": "Slim Fit Jeans Pallets",
+    "timePeriod": "(All Periods)"
+  }
+]

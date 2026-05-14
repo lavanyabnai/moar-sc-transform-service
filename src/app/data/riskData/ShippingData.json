@@ -1,0 +1,14 @@
+[
+  {
+    "site": "Dubai Distribution Centre",
+    "product": "Slim Fit Jeans",
+    "type": "Simple make policy",
+    "parameter": "Time",
+    "bom": "BOM Garment Assembly",
+    "production": "1.45",
+    "currency": "USD",
+    "co2": "0",
+    "time": "(All periods)"
+  }
+
+]

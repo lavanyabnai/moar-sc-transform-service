@@ -1,0 +1,6 @@
+ignoredBuiltDependencies:
+  - '@progress/kendo-licensing'
+  - bun
+  - esbuild
+  - sharp
+  - unrs-resolver
